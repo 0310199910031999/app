@@ -10,6 +10,9 @@ class Settings(BaseSettings):
     SMTP_PASSWORD: str
     SMTP_FROM_EMAIL: str
     SMTP_FROM_NAME: str
+    AZURE_CLIENT_ID: str
+    AZURE_TENANT_ID: str
+    AZURE_CLIENT_SECRET: str
 
     # URL base sin el root_path (/dal) para enlaces en emails
     BASE_URL: str
