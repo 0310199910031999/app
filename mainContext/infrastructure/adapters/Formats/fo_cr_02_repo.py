@@ -124,6 +124,18 @@ class FOCR02RepoImpl(FOCR02Repo):
             "return_signature_path": model.return_signature_path,
             "return_date_signed": model.return_date_signed if model.return_date_signed else None,
             "return_observations": model.return_observations,
+            "receiver_role": model.receiver_role,
+            "receiver_id_type": model.receiver_id_type,
+            "receiver_id": model.receiver_id,
+            "authorized_person": model.authorized_person,
+            "authorized_usage_address": model.authorized_usage_address,
+            "rental_start_date": model.rental_start_date if model.rental_start_date else None,
+            "return_deadline_at": model.return_deadline_at if model.return_deadline_at else None,
+            "authorized_duration": model.authorized_duration,
+            "return_address": model.return_address,
+            "authorized_return_receiver": model.authorized_return_receiver,
+            "reception_schedule": model.reception_schedule,
+            "return_method": model.return_method,
         }
     
     def _delete_existing_signature(self, model_id: int, save_dir: str):
@@ -310,6 +322,30 @@ class FOCR02RepoImpl(FOCR02Repo):
                 model.reception_name = dto.reception_name
             if dto.employee_id:
                 model.employee_id = dto.employee_id
+            if dto.receiver_role:
+                model.receiver_role = dto.receiver_role
+            if dto.receiver_id_type:
+                model.receiver_id_type = dto.receiver_id_type
+            if dto.receiver_id:
+                model.receiver_id = dto.receiver_id
+            if dto.authorized_person:
+                model.authorized_person = dto.authorized_person
+            if dto.authorized_usage_address:
+                model.authorized_usage_address = dto.authorized_usage_address
+            if dto.rental_start_date:
+                model.rental_start_date = dto.rental_start_date
+            if dto.return_deadline_at:
+                model.return_deadline_at = dto.return_deadline_at
+            if dto.authorized_duration:
+                model.authorized_duration = dto.authorized_duration
+            if dto.return_address:
+                model.return_address = dto.return_address
+            if dto.authorized_return_receiver:
+                model.authorized_return_receiver = dto.authorized_return_receiver
+            if dto.reception_schedule:
+                model.reception_schedule = dto.reception_schedule
+            if dto.return_method:
+                model.return_method = dto.return_method
             # Manejar additional_equipment
             if dto.additional_equipment:
                 # Buscar o crear el equipo adicional

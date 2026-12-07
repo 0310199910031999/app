@@ -35,3 +35,15 @@ class FOCR02:
     return_signature_path : str = None
     return_date_signed : datetime = None
     return_observations : str = None
+    receiver_role : str = None
+    receiver_id_type : str = None
+    receiver_id : str = None
+    authorized_person : str = None
+    authorized_usage_address : str = None
+    rental_start_date : datetime = None
+    return_deadline_at : datetime = None
+    authorized_duration : str = None
+    return_address : str = None
+    authorized_return_receiver : str = None
+    reception_schedule : str = None
+    return_method : str = None

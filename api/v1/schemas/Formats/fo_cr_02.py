@@ -109,6 +109,18 @@ class UpdateFOCR02Schema(BaseModel):
     reception_name: Optional[str] = None
     additional_equipment: Optional[FOCRAddEquipmentSchema] = None
     employee_id: Optional[int] = None
+    receiver_role: Optional[str] = None
+    receiver_id_type: Optional[str] = None
+    receiver_id: Optional[str] = None
+    authorized_person: Optional[str] = None
+    authorized_usage_address: Optional[str] = None
+    rental_start_date: Optional[datetime] = None
+    return_deadline_at: Optional[datetime] = None
+    authorized_duration: Optional[str] = None
+    return_address: Optional[str] = None
+    authorized_return_receiver: Optional[str] = None
+    reception_schedule: Optional[str] = None
+    return_method: Optional[str] = None
     
     class Config:
         from_attributes = True
@@ -163,3 +175,15 @@ class FOCR02Schema(BaseResponseSchema):
     return_signature_path: Optional[str] = None
     return_date_signed: Optional[datetime] = None
     return_observations: Optional[str] = None
+    receiver_role: Optional[str] = None
+    receiver_id_type: Optional[str] = None
+    receiver_id: Optional[str] = None
+    authorized_person: Optional[str] = None
+    authorized_usage_address: Optional[str] = None
+    rental_start_date: Optional[datetime] = None
+    return_deadline_at: Optional[datetime] = None
+    authorized_duration: Optional[str] = None
+    return_address: Optional[str] = None
+    authorized_return_receiver: Optional[str] = None
+    reception_schedule: Optional[str] = None
+    return_method: Optional[str] = None
